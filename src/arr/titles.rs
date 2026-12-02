@@ -553,6 +553,7 @@ macro_rules! options_input {
                 filler_policy: None,
                 recap_policy: None,
                 release_numbering: None,
+                library_numbering: None,
                 required_audio_languages: None,
                 preferred_audio_languages: None,
             }
@@ -599,6 +600,7 @@ fn add_input(
         runtime_minutes: None,
         language: None,
         content_status: None,
+        link_same_film: None,
     }
 }
 
@@ -948,6 +950,8 @@ async fn delete_title(
                     delete_files_on_disk: Some(false),
                     preview_fingerprint: None,
                     typed_confirmation: None,
+                    linked_film_choice: None,
+                    linked_film_others: None,
                 },
             },
         )
