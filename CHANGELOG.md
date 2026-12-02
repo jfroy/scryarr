@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0](https://github.com/jfroy/scryarr/compare/v0.2.5...v0.3.0) - 2026-12-02
+
+### Other
+
+- *(scryer)* track scryer 0.23.3
+- *(deps)* update rust crate rustls to v0.23.47 ([#39](https://github.com/jfroy/scryarr/pull/39))
+- *(deps)* update rust crate graphql_client to v0.16.1 ([#36](https://github.com/jfroy/scryarr/pull/36))
+- *(deps)* update rust docker tag to v1.100.1 ([#33](https://github.com/jfroy/scryarr/pull/33))
+
 ## [0.2.5](https://github.com/jfroy/scryarr/compare/v0.2.4...v0.2.5) - 2026-11-30
 
 ### Other
