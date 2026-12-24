@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.4](https://github.com/jfroy/scryarr/compare/v0.3.3...v0.3.4) - 2026-12-24
+
+### Fixed
+
+- *(deps)* update rust crate scryer-plugin-sdk to v3.24.0 ([#60](https://github.com/jfroy/scryarr/pull/60))
+
+### Other
+
+- *(deps)* update rust to v1.101.0 ([#64](https://github.com/jfroy/scryarr/pull/64))
+- *(deps)* update rust crate thiserror to v2.0.24 ([#63](https://github.com/jfroy/scryarr/pull/63))
+- *(deps)* update rust crate thiserror to v2.0.23 ([#62](https://github.com/jfroy/scryarr/pull/62))
+
 ## [0.3.3](https://github.com/jfroy/scryarr/compare/v0.3.2...v0.3.3) - 2026-12-21
 
 ### Fixed
