@@ -28,6 +28,8 @@ jobs:
   # Keep native code out of the build. Only the crates listed here may compile
   # C (or need cmake/bindgen) at build time; anything else that pulls in a C
   # library fails the check, so a dependency update cannot add one silently.
+  # aws-lc-sys is allowed for post-quantum TLS. ring is no longer compiled, but
+  # cargo metadata still lists it as an optional dependency.
   native-deps:
     runs-on: ubuntu-latest
     steps:
@@ -37,7 +39,7 @@ jobs:
           toolchain: 1.101.0
       - name: Check crates that build native code
         run: |
-          allowed=$'libsqlite3-sys\nring'
+          allowed=$'aws-lc-sys\nlibsqlite3-sys\nring'
           found=$(cargo metadata --locked --format-version 1 | jq -r '
             (.packages | map({key: .id, value: .name}) | from_entries) as $n
             | .resolve.nodes[]

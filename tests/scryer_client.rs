@@ -10,7 +10,7 @@ use wiremock::{Mock, MockServer, ResponseTemplate};
 fn client(base: &str) -> ScryerClient {
     ScryerClient::new(
         &Url::parse(base).unwrap(),
-        scryarr::http_client().build().unwrap(),
+        reqwest::Client::builder().build().unwrap(),
     )
 }
 
