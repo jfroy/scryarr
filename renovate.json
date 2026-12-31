@@ -35,6 +35,12 @@
       "matchDatasources": ["docker"],
       "matchDepNames": ["rust"],
       "groupName": "rust toolchain"
+    },
+    {
+      "description": "scryer-sync pins the plugin SDK to the version the vendored scryer release ships",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["scryer-plugin-sdk"],
+      "enabled": false
     }
   ]
 }

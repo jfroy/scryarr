@@ -520,6 +520,7 @@ pub(super) async fn search(st: &AppState, conn: &Conn, title_id: &str) -> Result
                     title_id: Some(title_id.to_string()),
                     season_number: None,
                     wanted_item_id: None,
+                    quality_profile_key: None,
                 },
             },
         )
@@ -601,6 +602,7 @@ fn add_input(
         language: None,
         content_status: None,
         link_same_film: None,
+        disabled_quality_profile_keys: None,
     }
 }
 

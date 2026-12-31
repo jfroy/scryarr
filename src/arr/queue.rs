@@ -392,6 +392,7 @@ pub async fn delete_queue(
                         client_type: client_type.to_string(),
                         download_client_item_id: item_id.to_string(),
                         is_history: false,
+                        remove_data: None,
                     },
                 },
             )
@@ -458,6 +459,9 @@ async fn history_for(
                     episode_id: None,
                     collection_id: None,
                     group_by_event: None,
+                    event_time: None,
+                    actor_kinds: None,
+                    exclude_actor_kinds: None,
                     limit: Some(HISTORY_LIMIT),
                     offset: None,
                 },
