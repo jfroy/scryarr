@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/jfroy/scryarr/compare/v0.4.0...v0.5.0) - 2026-12-31
+
+### Fixed
+
+- *(deps)* move TLS to aws-lc-rs for post-quantum key exchange ([#76](https://github.com/jfroy/scryarr/pull/76))
+
+### Other
+
+- *(deps)* lock file maintenance ([#46](https://github.com/jfroy/scryarr/pull/46))
+
 ## [0.4.0](https://github.com/jfroy/scryarr/compare/v0.3.4...v0.4.0) - 2026-12-31
 
 ### Other
