@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0](https://github.com/jfroy/scryarr/compare/v0.3.4...v0.4.0) - 2026-12-31
+
+### Other
+
+- *(scryer)* track scryer 0.24.0 ([#75](https://github.com/jfroy/scryarr/pull/75))
+- *(deps)* update rust crate thiserror to v2.0.28 ([#74](https://github.com/jfroy/scryarr/pull/74))
+- *(deps)* update rust crate serde_json to v1.0.158 ([#73](https://github.com/jfroy/scryarr/pull/73))
+- *(deps)* update rust crate reqwest to v0.13.6 ([#72](https://github.com/jfroy/scryarr/pull/72))
+- *(deps)* update rust:1.101.0-bookworm docker digest to 2c873f0 ([#71](https://github.com/jfroy/scryarr/pull/71))
+- *(deps)* update rust docker tag to v1.101.0 ([#69](https://github.com/jfroy/scryarr/pull/69))
+
 ## [0.3.4](https://github.com/jfroy/scryarr/compare/v0.3.3...v0.3.4) - 2026-12-28
 
 ### Fixed
